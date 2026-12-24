@@ -1,0 +1,7 @@
+{
+  "/(public)/page": "app/(public)/page.js",
+  "/(public)/admin-start/page": "app/(public)/admin-start/page.js",
+  "/(public)/admin-login/page": "app/(public)/admin-login/page.js",
+  "/(public)/user-register/page": "app/(public)/user-register/page.js",
+  "/(public)/user-login/page": "app/(public)/user-login/page.js"
+}
